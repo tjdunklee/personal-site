@@ -1,14 +1,19 @@
 {
   "jobs": [
     {
+      "company": "Marvin",
+      "title": "Senior Web Developer",
+      "dates": "2026 - Present"
+    },
+    {
       "company": "General Mills",
       "title": "Contract Senior Software Engineer",
-      "dates": "2020 - Present"
+      "dates": "2020 - 2026"
     },
     {
       "company": "Freelance",
       "title": "Senior Developer / UI Designer",
-      "dates": "2020 - Present"
+      "dates": "2020 - 2026"
     },
     {
       "company": "Modern Tribe",
